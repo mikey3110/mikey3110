@@ -34,7 +34,7 @@ I enjoy understanding how the whole system fits together, from the screen a pers
   <img src="https://img.shields.io/badge/Java-e6f1ed?style=flat-square&logo=openjdk&logoColor=1d6b52" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-e6f1ed?style=flat-square&logo=springboot&logoColor=1d6b52" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Spring_Security-e6f1ed?style=flat-square&logo=springsecurity&logoColor=1d6b52" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/JWT-e6f1ed?style=flat-square&logo=jsonwebtokens&logoColor=1d6b52" alt="JWT" />
+  <img src="https://img.shields.io/badge/JWT-e6f1ed?style=flat-square" alt="JWT" />
   <img src="https://img.shields.io/badge/Hibernate-e6f1ed?style=flat-square&logo=hibernate&logoColor=1d6b52" alt="Hibernate" />
   <img src="https://img.shields.io/badge/MySQL-e6f1ed?style=flat-square&logo=mysql&logoColor=1d6b52" alt="MySQL" />
   <img src="https://img.shields.io/badge/React-e6f1ed?style=flat-square&logo=react&logoColor=1d6b52" alt="React" />
